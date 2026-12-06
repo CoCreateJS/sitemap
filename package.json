@@ -3,15 +3,16 @@
   "version": "3.0.0",
   "description": "Server-side XML sitemap engine with image, video, and news metadata extraction and dynamic sitemap sharding.",
   "keywords": [
+    "javascript",
+    "nodejs",
     "sitemap",
-    "xml-sitemap",
-    "seo-automation",
-    "sitemap-sharding",
-    "google-news-sitemap",
-    "video-sitemap",
+    "xml",
+    "seo",
+    "sitemap-index",
     "image-sitemap",
-    "html-parsing",
-    "cocreate-server"
+    "video-sitemap",
+    "google-news-sitemap",
+    "cocreatejs"
   ],
   "publishConfig": {
     "access": "public"
